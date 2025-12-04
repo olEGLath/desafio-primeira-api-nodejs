@@ -1,0 +1,17 @@
+POST http://localhost:3333/courses
+Content-Type: application/json
+
+{
+  "title": "Docker"
+}
+###
+
+GET http://localhost:3333/courses
+
+###
+
+GET http://localhost:3333/courses/d01f35f4-ff5d-4e5a-89fa-8c3610282e91
+
+---------
+
+PATCH http://localhost:3333/me/avatar
